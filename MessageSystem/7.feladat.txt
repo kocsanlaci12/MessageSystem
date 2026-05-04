@@ -1,0 +1,7 @@
+7. Üzenetsor vezérelt fájlfeldolgozó rendszer bővíthető formátumokkal
+Készítsen egy kliensalkalmazást, ami HTTP POST-kérésekkel szöveges adatokat küld egy üzenetsorvezérelt mintarendszerbe. 
+Úgy tervezze meg az alaprendszert, hogy később nemcsak szöveges, hanem más, pl. bináris állományokat is tudjon kezelni.
+A mintarendszer alapfeladata, hogy megszámolja a szöveges állományokban a szavak számát és eredményként visszaadja a kliensnek. 
+Készítsen egy futtató környezetet, amiben több kliens párhuzamosan, véletlenszerű állományokkal használja a szolgáltatást. 
+Készítsen legalább 3 mintaszöveget a teszteléshez. Tételezzük fel, hogy a működő rendszert ki kell egészíteni egy új funkcióval: most már bmp-formátumú képeket is lehet küldeni, amelyeknél a rendszer a kép méretét adja vissza eredményként. 
+Készítse el úgy a rendszert, hogy menet közben lehessen kicserélni a kliens és szerverkomponenseket, azaz nem lehet leállítani a rendszert.
